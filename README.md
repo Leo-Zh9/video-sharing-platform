@@ -1,6 +1,6 @@
-# Reactflix
+# Video Sharing Platform
 
-A full-stack video sharing platform combining YouTube functionality with a Netflix-style UI.
+**Reactflix** is a full-stack video sharing platform combining YouTube-style features with a Netflix-inspired interface. Users can upload and stream videos, subscribe to channels, organize playlists, and interact through comments and likes. The Express API stores application data in MongoDB and video files in AWS S3.
 
 ## Features
 
@@ -34,13 +34,16 @@ A full-stack video sharing platform combining YouTube functionality with a Netfl
 
 ## Installation
 
-Install dependencies for both client and server:
+Clone the repository and install root, client, and server dependencies:
 
 ```bash
+git clone https://github.com/Leo-Zh9/video-sharing-platform.git
+cd video-sharing-platform
+npm install
 npm run install:all
 ```
 
-Or install separately:
+Then, to reinstall either application separately:
 
 ```bash
 npm run install:client
@@ -62,7 +65,7 @@ Create `.env` files in both `client` and `server` directories with the required 
 
 ## Running the Application
 
-Start both client and server concurrently:
+Start both client and server concurrently from the repository root:
 
 ```bash
 npm run dev
@@ -75,10 +78,12 @@ npm run dev:client  # Frontend only
 npm run dev:server  # Backend only
 ```
 
+The frontend runs on http://localhost:5173 and the API on http://localhost:5000.
+
 ## Project Structure
 
 ```
-reactflix/
+video-sharing-platform/
 ├── client/              # React frontend
 │   ├── src/
 │   │   ├── components/  # Reusable components
